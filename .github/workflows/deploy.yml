@@ -24,10 +24,13 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+      - name: Read Node version
+        id: node
+        run: echo "version=$(cat .nvmrc)" >> "$GITHUB_OUTPUT"
       - name: Build with Astro
         uses: withastro/action@v6
         with:
-          node-version: 24
+          node-version: ${{ steps.node.outputs.version }}
 
   deploy:
     needs: build
