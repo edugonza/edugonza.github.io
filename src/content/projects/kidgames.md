@@ -1,6 +1,6 @@
 ---
 title: Kid Games
-description: Ten free educational games for children aged about 3 to 6, with spoken instructions in four languages. They run in the browser and work offline once installed.
+description: Free educational games for children aged about 3 to 6, with spoken instructions in four languages. They run in the browser and work offline once installed.
 order: 4
 featured: true
 tags: [javascript, pwa, offline, education]
