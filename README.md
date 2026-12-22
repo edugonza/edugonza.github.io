@@ -4,6 +4,9 @@ Personal site and blog, built with [Astro](https://astro.build) and deployed to 
 
 ## Develop
 
+Needs Node 26; npm refuses to run with any other major version. With nvm, run `nvm install` to
+get it. To upgrade, change both `.nvmrc` (also used by the deploy) and `devEngines` in `package.json`.
+
 ```sh
 npm install
 npm run dev       # http://localhost:4321 (drafts are visible here)
