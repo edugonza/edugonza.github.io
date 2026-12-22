@@ -1,7 +1,7 @@
 ---
 title: "PhD thesis: Process mining on databases"
 description: My PhD thesis at Eindhoven University of Technology, on extracting event data from real-life databases and querying it to build better event logs for process mining.
-order: 4
+order: 5
 tags: [research, process-mining, databases, phd]
 url: https://research.tue.nl/p/en/research-outputs/process-mining-on-databases-extracting-event-data-from-real-life-
 status: archived
